@@ -1,0 +1,32 @@
+{
+  "id": "S-1003",
+  "scores": {
+    "mission": {
+      "points": 22,
+      "why": "Close to the mission, though teaching isn't the core program.",
+      "quote": "teach cooking and nutrition with partner schools"
+    },
+    "people": {
+      "points": 16,
+      "why": "The nonprofit has six school partners in a rural county.",
+      "quote": "Programs should reach students in grades 3 through 8"
+    },
+    "capacity": {
+      "points": 14,
+      "why": "Six partners clears the minimum of three if the agreements are signed.",
+      "quote": "signed agreements with at least three schools"
+    },
+    "award": {
+      "points": 12,
+      "why": "A useful size, and below the largest grant already managed.",
+      "not_stated": true
+    },
+    "effort": {
+      "points": 12,
+      "why": "Volunteer time could cover the match.",
+      "quote": "may be in-kind, including volunteer time"
+    }
+  },
+  "stretch": "The six school partnerships are on file, but signed agreements are not.",
+  "flags": []
+}

@@ -1,0 +1,23 @@
+{
+  "note": "Fictional nonprofit. Every fact here is invented.",
+  "name": "Cedar Fork Food Project",
+  "applicant_type": "12",
+  "applicant_type_label": "Nonprofit with 501(c)(3) status",
+  "location": "Alder County, North Carolina (fictional, rural)",
+  "mission": "Get fresh food to rural households that can't easily reach a grocery store.",
+  "search_keywords": ["food access", "nutrition education", "food recovery", "older adults nutrition"],
+  "facts": {
+    "founded": 2014,
+    "annual_budget_usd": 640000,
+    "paid_staff": 9,
+    "volunteers": 310,
+    "households_served_weekly": 1150,
+    "pantry_sites": 2,
+    "mobile_markets": 1,
+    "refrigerated_vans": 1,
+    "school_partners": 6,
+    "pounds_of_food_recovered_2025": 412000,
+    "largest_grant_managed_usd": 120000,
+    "federal_grants_managed": 0
+  }
+}

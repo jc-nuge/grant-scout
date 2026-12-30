@@ -1,0 +1,6 @@
+# Live runs stay on your machine
+data/
+demo/
+.env
+.DS_Store
+__pycache__/

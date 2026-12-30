@@ -1,0 +1,32 @@
+{
+  "id": "S-1001",
+  "scores": {
+    "mission": {
+      "points": 29,
+      "why": "Mobile markets and pantries are what the nonprofit already runs.",
+      "quote": "mobile markets, pantry expansion and local sourcing"
+    },
+    "people": {
+      "points": 19,
+      "why": "It serves a rural county.",
+      "quote": "Priority goes to organizations already serving rural counties"
+    },
+    "capacity": {
+      "points": 14,
+      "why": "Quarterly reports are manageable, but the nonprofit has never run a federal grant.",
+      "quote": "quarterly progress reports and an annual financial report"
+    },
+    "award": {
+      "points": 13,
+      "why": "The posted range allows a request the organization can manage.",
+      "not_stated": true
+    },
+    "effort": {
+      "points": 14,
+      "why": "A short application with nothing to match.",
+      "quote": "No match is required"
+    }
+  },
+  "stretch": "This would be the organization's first federal grant, and the top award is about twice the largest grant it has managed.",
+  "flags": []
+}

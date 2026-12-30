@@ -1,0 +1,32 @@
+{
+  "id": "S-1011",
+  "scores": {
+    "mission": {
+      "points": 21,
+      "why": "Pantries are named, but this pays for planning rather than food.",
+      "quote": "growers, food pantries and local buyers"
+    },
+    "people": {
+      "points": 16,
+      "why": "Rural groups are included.",
+      "quote": "Rural partnerships are welcome"
+    },
+    "capacity": {
+      "points": 13,
+      "why": "A one-year planning project is within reach.",
+      "quote": "Planning projects last 12 months"
+    },
+    "award": {
+      "points": 7,
+      "why": "No amount is posted, so this is scored in the middle.",
+      "not_stated": true
+    },
+    "effort": {
+      "points": 11,
+      "why": "The first step is short.",
+      "quote": "A short letter of intent comes first"
+    }
+  },
+  "stretch": "Eligibility, award size and deadline are all missing from the listing.",
+  "flags": []
+}

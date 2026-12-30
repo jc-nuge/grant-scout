@@ -1,0 +1,32 @@
+{
+  "id": "S-1009",
+  "scores": {
+    "mission": {
+      "points": 18,
+      "why": "Home-delivered meals are close to the mission; fall prevention and wellness visits aren't.",
+      "quote": "home-delivered meals, fall prevention and wellness visits"
+    },
+    "people": {
+      "points": 17,
+      "why": "Rural areas are encouraged.",
+      "quote": "Rural service areas are encouraged"
+    },
+    "capacity": {
+      "points": 9,
+      "why": "The required partner and health reporting are both new.",
+      "quote": "must partner with a licensed home health provider"
+    },
+    "award": {
+      "points": 12,
+      "why": "A workable range.",
+      "not_stated": true
+    },
+    "effort": {
+      "points": 8,
+      "why": "A long application with a partner agreement to negotiate.",
+      "quote": "a partner agreement and a data-privacy plan"
+    }
+  },
+  "stretch": "It needs a licensed home health partner, and none is on file.",
+  "flags": []
+}

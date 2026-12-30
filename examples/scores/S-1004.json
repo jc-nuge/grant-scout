@@ -1,0 +1,32 @@
+{
+  "id": "S-1004",
+  "scores": {
+    "mission": {
+      "points": 27,
+      "why": "Food recovery is an existing program with one refrigerated van.",
+      "quote": "move surplus food to people who need it"
+    },
+    "people": {
+      "points": 15,
+      "why": "The preference likely fits, though the listing doesn't mention rural areas.",
+      "quote": "projects serving low-income communities"
+    },
+    "capacity": {
+      "points": 16,
+      "why": "The recovery program is running and already counts pounds recovered.",
+      "quote": "must already operate a food recovery program"
+    },
+    "award": {
+      "points": 12,
+      "why": "The ceiling is close to the largest grant already managed.",
+      "not_stated": true
+    },
+    "effort": {
+      "points": 5,
+      "why": "The cash match and vendor quotes are a lot to settle in about three weeks.",
+      "quote": "A 20 percent cash match is required"
+    }
+  },
+  "stretch": "The match has to be cash, and the deadline is close.",
+  "flags": []
+}

@@ -1,0 +1,16 @@
+{
+  "dimensions": {
+    "mission":  {"max": 30, "ask": "Does the funded work match what the nonprofit already does?"},
+    "people":   {"max": 20, "ask": "Does it target the people and places the nonprofit serves?"},
+    "capacity": {"max": 20, "ask": "Could the current team deliver and report on it?"},
+    "award":    {"max": 15, "ask": "Is the amount useful without being larger than the nonprofit can manage?"},
+    "effort":   {"max": 15, "ask": "Is the application and match worth it for the likely return?"}
+  },
+  "draft_at": 70,
+  "near_miss_at": 60,
+  "hard_stops": {
+    "min_days_to_deadline": 10,
+    "max_award_floor_usd": 320000,
+    "min_award_ceiling_usd": 15000
+  }
+}

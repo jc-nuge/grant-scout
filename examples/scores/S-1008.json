@@ -1,0 +1,32 @@
+{
+  "id": "S-1008",
+  "scores": {
+    "mission": {
+      "points": 4,
+      "why": "Route planning is unrelated to food access.",
+      "quote": "route studies, rider surveys and scheduling software"
+    },
+    "people": {
+      "points": 12,
+      "why": "Rural counties are a likely match.",
+      "quote": "counties without fixed-route service receive priority"
+    },
+    "capacity": {
+      "points": 4,
+      "why": "The nonprofit has no transit planning experience on file.",
+      "quote": "experience planning public transportation"
+    },
+    "award": {
+      "points": 11,
+      "why": "A manageable size.",
+      "not_stated": true
+    },
+    "effort": {
+      "points": 4,
+      "why": "A full narrative for work outside the mission.",
+      "quote": "an 8-page narrative and a work plan"
+    }
+  },
+  "stretch": "The funded work is transit planning, which the nonprofit doesn't do.",
+  "flags": []
+}
