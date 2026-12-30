@@ -30,15 +30,11 @@ A small nonprofit doesn't have someone to read every grant listing. Good ones ge
 ## How it works
 
 ```mermaid
-flowchart LR
-    A[Scan public listings] --> B[Hard stops]
-    B --> C[Claude reads and scores]
-    C --> D[Evidence check]
-    D --> E[Claude drafts]
-    E --> F[Draft check]
-    F --> G[Review page]
-    G --> H[A person decides]
-    H -. outcome .-> I[Lessons update the rules]
+flowchart TD
+    A["1. Scan listings and apply hard stops"] --> B["2. Claude scores, code checks the evidence"]
+    B --> C["3. Claude drafts, code checks the numbers"]
+    C --> D["4. A person decides"]
+    D -. "outcomes improve the rules" .-> A
 ```
 
 **Claude makes the judgment calls. Code checks what can be checked.**
